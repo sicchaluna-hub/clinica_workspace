@@ -47,3 +47,10 @@ Thumbs.db
 .claude/settings.local.json
 .nx/polygraph
 .nx/self-healing
+test-output
+
+# Next.js
+.next
+out
+
+/generated/prisma
